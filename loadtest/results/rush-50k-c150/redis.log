@@ -1,0 +1,15 @@
+1821:C 10 Dec 2026 14:54:00.247 # oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1821:C 10 Dec 2026 14:54:00.247 # Redis version=7.0.15, bits=64, commit=00000000, modified=0, pid=1821, just started
+1821:C 10 Dec 2026 14:54:00.247 # Configuration loaded
+1821:M 10 Dec 2026 14:54:00.248 * monotonic clock: POSIX clock_gettime
+1821:M 10 Dec 2026 14:54:00.248 # Warning: Could not create server TCP listening socket ::*:6379: unable to bind socket, errno: 97
+1821:M 10 Dec 2026 14:54:00.248 * Running mode=standalone, port=6379.
+1821:M 10 Dec 2026 14:54:00.248 # Server initialized
+1821:M 10 Dec 2026 14:54:00.248 # WARNING Memory overcommit must be enabled! Without it, a background save or replication may fail under low memory condition. Being disabled, it can can also cause failures without low memory condition, see https://github.com/jemalloc/jemalloc/issues/1328. To fix this issue add 'vm.overcommit_memory = 1' to /etc/sysctl.conf and then reboot or run the command 'sysctl vm.overcommit_memory=1' for this to take effect.
+1821:M 10 Dec 2026 14:54:00.250 * Creating AOF base file appendonly.aof.1.base.rdb on server start
+1821:M 10 Dec 2026 14:54:00.250 * Creating AOF incr file appendonly.aof.1.incr.aof on server start
+1821:M 10 Dec 2026 14:54:00.250 * Ready to accept connections
+1821:signal-handler (1796914459) Received SIGTERM scheduling shutdown...
+1821:M 10 Dec 2026 14:54:19.842 # User requested shutdown...
+1821:M 10 Dec 2026 14:54:19.842 * Calling fsync() on the AOF file.
+1821:M 10 Dec 2026 14:54:19.842 # Redis is now ready to exit, bye bye...

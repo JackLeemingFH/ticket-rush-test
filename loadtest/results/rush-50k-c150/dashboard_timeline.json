@@ -1,0 +1,160 @@
+[
+ {
+  "t": 0.04,
+  "availableTickets": 468,
+  "failedCheckoutsPerMinute": 0
+ },
+ {
+  "t": 0.62,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 0
+ },
+ {
+  "t": 1.17,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 2221
+ },
+ {
+  "t": 1.76,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 2221
+ },
+ {
+  "t": 2.38,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 5875
+ },
+ {
+  "t": 3.01,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 8401
+ },
+ {
+  "t": 3.63,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 8401
+ },
+ {
+  "t": 4.2,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 11023
+ },
+ {
+  "t": 4.76,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 11023
+ },
+ {
+  "t": 5.31,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 13784
+ },
+ {
+  "t": 5.89,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 15608
+ },
+ {
+  "t": 6.45,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 17360
+ },
+ {
+  "t": 7.09,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 20752
+ },
+ {
+  "t": 7.71,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 20752
+ },
+ {
+  "t": 8.27,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 23775
+ },
+ {
+  "t": 8.81,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 23775
+ },
+ {
+  "t": 9.41,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 27953
+ },
+ {
+  "t": 9.99,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 29705
+ },
+ {
+  "t": 10.6,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 31566
+ },
+ {
+  "t": 11.15,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 35033
+ },
+ {
+  "t": 11.72,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 35033
+ },
+ {
+  "t": 12.32,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 39562
+ },
+ {
+  "t": 12.9,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 39562
+ },
+ {
+  "t": 13.5,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 43099
+ },
+ {
+  "t": 14.1,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 46742
+ },
+ {
+  "t": 14.66,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 46742
+ },
+ {
+  "t": 15.28,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 49681
+ },
+ {
+  "t": 15.78,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 49681
+ },
+ {
+  "t": 16.28,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 50483
+ },
+ {
+  "t": 16.79,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 50483
+ },
+ {
+  "t": 17.24,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 50483,
+  "barcodesPending": 0,
+  "barcodesInFlight": 0,
+  "barcodesDead": 0
+ }
+]

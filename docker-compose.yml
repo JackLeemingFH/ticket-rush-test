@@ -1,0 +1,47 @@
+services:
+  redis:
+    image: redis:7-alpine
+    # appendonly + fsync every second: a Redis crash loses at most ~1s of writes.
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec", "--save", ""]
+    volumes:
+      - redis-data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
+
+  barcode:
+    build: ./barcode-service
+    ports:
+      - "9090:9090"
+
+  app:
+    build: ./app
+    ports:
+      - "8080:8080"
+    environment:
+      BARCODE_URL: http://barcode:9090
+      REDIS_URL: redis://redis:6379/0
+      TOTAL_TICKETS: "500"
+      WEB_CONCURRENCY: "4"
+    depends_on:
+      redis:
+        condition: service_healthy
+
+  worker:
+    build: ./app
+    command: ["python", "worker.py"]
+    environment:
+      BARCODE_URL: http://barcode:9090
+      REDIS_URL: redis://redis:6379/0
+      BARCODE_CONCURRENCY: "20"
+    depends_on:
+      redis:
+        condition: service_healthy
+      barcode:
+        condition: service_started
+    restart: unless-stopped
+
+volumes:
+  redis-data:

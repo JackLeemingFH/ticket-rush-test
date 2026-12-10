@@ -1,0 +1,77 @@
+{
+  "config": {
+    "base": "http://localhost:8080",
+    "barcode": "http://localhost:9090",
+    "users": 50000,
+    "tickets": 500,
+    "dupe_rate": 0.02,
+    "concurrency": 1000,
+    "client_timeout": 5.0,
+    "drain_timeout": 300.0,
+    "retries": 3,
+    "seed": 42,
+    "out": "loadtest/results/rush-50k-c1000-overload"
+  },
+  "requests_sent": 51000,
+  "unique_users": 50000,
+  "double_clicks": 1000,
+  "rush_seconds": 19.84,
+  "throughput_rps": 2571,
+  "http_attempts": 59939,
+  "status_counts_all_attempts": {
+    "200": 517,
+    "503": 8947,
+    "409": 50475
+  },
+  "final_outcome_per_request": {
+    "200": 517,
+    "409": 50475,
+    "503": 8
+  },
+  "latency_ms_per_attempt": {
+    "p50": 297.14,
+    "p95": 423.76,
+    "p99": 472.08,
+    "p99.9": 521.89,
+    "max": 532.75,
+    "mean": 292.18,
+    "over_200ms": 50652
+  },
+  "dashboard_before": {
+    "availableTickets": 500,
+    "failedCheckoutsPerMinute": 0
+  },
+  "dashboard_after_rush": {
+    "availableTickets": 0,
+    "failedCheckoutsPerMinute": 59422
+  },
+  "barcode_drain_seconds": 0.0,
+  "vendor_calls": {
+    "total": 777,
+    "dropped": 200,
+    "lost_reply": 77,
+    "slow": 76,
+    "ok": 500
+  },
+  "vendor_issued_total": 500,
+  "vendor_max_issued_for_one_ticket": 1,
+  "checks": {
+    "exactly 500 tickets sold": true,
+    "no ticket shared between users": true,
+    "no user holds two tickets (double-clicks got the same ticket)": true,
+    "dashboard shows 0 available after rush": true,
+    "dashboard failures/min matches non-200 replies": true,
+    "no hidden sales (users told 'failed' really have no ticket)": true,
+    "sold-out users have no ticket (sampled)": true,
+    "every checkout reply < 200ms": false,
+    "barcode queue drained": true,
+    "every buyer has a barcode": true,
+    "vendor issued exactly one barcode per ticket": true,
+    "app barcodes match vendor records": true
+  },
+  "all_passed": false,
+  "slow_attempts_started_at_s": {
+    "first": 0.008,
+    "last": 19.578
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "requests_sent": 51000,
+  "unique_users": 50000,
+  "double_clicks": 1000,
+  "rush_seconds": 15.29,
+  "throughput_rps": 3335,
+  "http_attempts": 51000,
+  "status_counts_all_attempts": {
+    "200": 517,
+    "409": 50483
+  },
+  "final_outcome_per_request": {
+    "200": 517,
+    "409": 50483
+  },
+  "latency_ms_per_attempt": {
+    "p50": 43.41,
+    "p95": 70.81,
+    "p99": 91.5,
+    "p99.9": 172.67,
+    "max": 189.62,
+    "mean": 44.88,
+    "over_200ms": 0
+  },
+  "dashboard_before": {
+    "availableTickets": 500,
+    "failedCheckoutsPerMinute": 0
+  },
+  "dashboard_after_rush": {
+    "availableTickets": 0,
+    "failedCheckoutsPerMinute": 50483
+  },
+  "barcode_drain_seconds": 0.0,
+  "vendor_calls": {
+    "total": 777,
+    "dropped": 200,
+    "lost_reply": 77,
+    "slow": 76,
+    "ok": 500
+  },
+  "vendor_issued_total": 500,
+  "vendor_max_issued_for_one_ticket": 1,
+  "checks": {
+    "exactly 500 tickets sold": true,
+    "no ticket shared between users": true,
+    "no user holds two tickets (double-clicks got the same ticket)": true,
+    "dashboard shows 0 available after rush": true,
+    "dashboard failures/min matches non-200 replies": true,
+    "no hidden sales (users told 'failed' really have no ticket)": true,
+    "sold-out users have no ticket (sampled)": true,
+    "every checkout reply < 200ms": true,
+    "barcode queue drained": true,
+    "every buyer has a barcode": true,
+    "vendor issued exactly one barcode per ticket": true,
+    "app barcodes match vendor records": true
+  },
+  "all_passed": true,
+  "slow_attempts_started_at_s": null
+}

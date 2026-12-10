@@ -1,0 +1,125 @@
+[
+ {
+  "t": 0.21,
+  "availableTickets": 500,
+  "failedCheckoutsPerMinute": 0
+ },
+ {
+  "t": 1.12,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 213
+ },
+ {
+  "t": 2.45,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 2389
+ },
+ {
+  "t": 3.71,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 7778
+ },
+ {
+  "t": 4.98,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 11793
+ },
+ {
+  "t": 6.08,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 14813
+ },
+ {
+  "t": 7.31,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 16489
+ },
+ {
+  "t": 8.29,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 20657
+ },
+ {
+  "t": 9.11,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 24782
+ },
+ {
+  "t": 10.34,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 28898
+ },
+ {
+  "t": 11.25,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 32540
+ },
+ {
+  "t": 12.4,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 35610
+ },
+ {
+  "t": 13.5,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 38956
+ },
+ {
+  "t": 14.29,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 40002
+ },
+ {
+  "t": 15.49,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 42333
+ },
+ {
+  "t": 16.45,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 47506
+ },
+ {
+  "t": 17.88,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 52080
+ },
+ {
+  "t": 18.95,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 53119
+ },
+ {
+  "t": 19.8,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 58826
+ },
+ {
+  "t": 20.3,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 59263
+ },
+ {
+  "t": 20.81,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 59422
+ },
+ {
+  "t": 21.32,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 59422
+ },
+ {
+  "t": 21.83,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 59422
+ },
+ {
+  "t": 21.84,
+  "availableTickets": 0,
+  "failedCheckoutsPerMinute": 59422,
+  "barcodesPending": 0,
+  "barcodesInFlight": 0,
+  "barcodesDead": 0
+ }
+]
